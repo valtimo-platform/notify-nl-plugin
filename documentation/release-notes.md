@@ -2,6 +2,16 @@
 
 Overzicht van wijzigingen per versie van de NotifyNL-plugin.
 
+## Externe plugin 0.1.0
+
+Eerste versie van deze plugin als externe plugin, naast de bestaande plugin.
+
+- Te gebruiken met de plugin **Mail**: je bouwblokken versturen e-mail via Mail, en jij kiest deze plugin
+  als mailprovider.
+- Verstuurt een NotifyNL-e-mailsjabloon, of een e-mail in platte tekst die je proces zelf opmaakt.
+
+Zie de [handleiding](externe-plugin.md).
+
 ## 2.0.3
 
 Ondersteuning voor Valtimo 13.48.0.
