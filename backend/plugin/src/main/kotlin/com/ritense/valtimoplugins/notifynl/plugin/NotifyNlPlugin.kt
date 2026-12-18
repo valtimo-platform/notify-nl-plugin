@@ -16,7 +16,6 @@
 
 package com.ritense.valtimoplugins.notifynl.plugin
 
-import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import com.ritense.plugin.annotation.Plugin
 import com.ritense.plugin.annotation.PluginAction
 import com.ritense.plugin.annotation.PluginActionProperty
@@ -37,6 +36,7 @@ import com.ritense.valtimoplugins.notifynl.domain.notification.SmsResponseFlat
 import com.ritense.valtimoplugins.notifynl.domain.template.TemplateRequest
 import com.ritense.valtimoplugins.notifynl.service.NotifyNlTokenGenerationService
 import org.operaton.bpm.engine.delegate.DelegateExecution
+import tools.jackson.module.kotlin.jacksonObjectMapper
 import java.net.URI
 
 @Plugin(
